@@ -173,12 +173,46 @@
   },
   "box_target_4": {
     "exp_name": "box_target_4",
-    "status": "not_completed",
-    "reason": "Colab runtime crashed before the experiment result was saved",
     "num_envs": 1024,
     "max_iters": 1001,
     "reward_overrides": {
       "box_target": 4.0
+    },
+    "checkpoint": "logs/box_target_4/model_1000.pt",
+    "elapsed_sec": 1502.9319252967834,
+    "mean_reward": 647.6791381835938,
+    "sr": 0,
+    "episodes": 10,
+    "grasps": 0,
+    "mean_episode_reward": 699.7032434821128,
+    "final_distances": [
+      0.22826174769780208,
+      0.3869085427042096,
+      0.4247430018855591,
+      0.3733172379203862,
+      0.39687117726112137,
+      0.2983377899964659,
+      0.3632558491851482,
+      0.43564459221837415,
+      0.38867219208180126,
+      0.38355630223917203
+    ],
+    "tensorboard_scalars": {
+      "Episode/out_of_bounds": 0.0,
+      "Episode/box_target": 0.07927117496728897,
+      "Episode/gripper_box": 0.9369077682495117,
+      "Episode/robot_target_qpos": 0.30110156536102295,
+      "Episode/no_floor_collision": 0.990185558795929,
+      "Loss/value": 0.6932352781295776,
+      "Loss/surrogate": -0.0034552107099443674,
+      "Loss/entropy": 17.68526840209961,
+      "Loss/learning_rate": 0.00017085937724914402,
+      "Policy/mean_std": 2.381174325942993,
+      "Perf/total_fps": 27643.0,
+      "Perf/collection_time": 1.220931053161621,
+      "Perf/learning_time": 0.26078295707702637,
+      "Train/mean_reward": 647.6791381835938,
+      "Train/mean_episode_length": 150.0
     }
   }
 }
